@@ -1,0 +1,17 @@
+{
+  "name": "portfolio",
+  "version": "1.0.0",
+  "scripts": {
+    "build:css": "postcss css/styles.css -o css/styles.min.css",
+    "build:js": "terser js/main.js -o js/main.min.js -c -m",
+    "build": "npm run build:css && npm run build:js",
+    "dev": "python3 -m http.server 8000",
+    "preview": "npm run build && npm run dev"
+  },
+  "devDependencies": {
+    "cssnano": "^6.0.0",
+    "postcss": "^8.4.0",
+    "postcss-cli": "^10.1.0",
+    "terser": "^5.46.2"
+  }
+}
